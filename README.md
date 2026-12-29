@@ -4,23 +4,37 @@
 > 
 > 🔍 **Search Query:**
 >   • `makerdan underwater-maps BathyScan GitHub`
->   • `makerdan underwater-maps deployed app BathyScan`
+>   • `BathyScan underwater maps deployed app`
 > 
-> 📚 **Found 15 Sources**
+> 📚 **Found 14 Sources**
 > 
-> 1. **bathymetry · GitHub Topics · GitHub**
->    📅 Published: 2026-10-05
->    🔗 https://github.com/topics/bathymetry
+> 1. **IOC-IHO/GEBCO Sub-Committee on Digital Bathymetry XIX**
+>    🔗 https://www.gebco.net/sites/default/files/documents/gebco_scdb_19_report.pdf
 > 
-> 2. **GitHub - SeaBathy/seabathy-android: See the seabed in 3D on your phone, anywhere in the world: your own depth maps, offline charts, tides and sea conditions. Free, no account or ads. Not for navigation.**
->    📅 Published: 2026-12-01
->    🔗 https://github.com/SeaBathy/seabathy-android
+> 2. **Bathymetry | Open Waters**
+>    🔗 https://openwaters.io/bathymetry/
 > 
-> 3. **Build software better, together**
->    📅 Published: 2025-09-29
->    🔗 https://github.com/topics/ocean-mapping
+> 3. **BathyMaps - Apps on Google Play**
+>    🔗 https://play.google.com/store/apps/details?id=com.bathymaps.test.app&hl=en
 > 
->    *...and 12 more sources*
+>    *...and 11 more sources*
 > 
 
-What would you like me to do with the BathyScan project information—for example, write a project summary, review the architecture, or help fill in the deployed URL? The repository details describe the app, but don’t provide a deployed URL.
+**BathyScan** is a web app for exploring bathymetry in interactive 3D, with annotations, environmental overlays, and offline support.
+
+| Field | Value |
+|---|---|
+| Project name | BathyScan |
+| Stack | pnpm workspaces; Node.js 24; TypeScript 5.9; React, Vite, React Three Fiber/Three.js; Express 5; PostgreSQL with Drizzle ORM; Zod; Orval; esbuild |
+| Deployed URL | Not provided |
+| GitHub repo | https://github.com/makerdan/underwater-maps |
+
+The search results did not surface a matching BathyScan repository or a public deployment, so the repository URL above comes from the details you provided; I can’t verify a deployed URL from the available results. [[1]](https://www.gebco.net/sites/default/files/documents/gebco_scdb_19_report.pdf)
+
+
+---
+
+**References:**
+
+[1] **IOC-IHO/GEBCO Sub-Committee on Digital Bathymetry XIX**
+ <https://www.gebco.net/sites/default/files/documents/gebco_scdb_19_report.pdf>
